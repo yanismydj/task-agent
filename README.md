@@ -1,3 +1,5 @@
+
+
 # TaskAgent
 
 [very alpha!] TaskAgent inverts the human-agent relationship: instead of humans directing coding agents, coding agents request human input when needed. It acts as an assistant PM, keeping coding agents busy and productive. It has two core responsibilities:
@@ -10,6 +12,8 @@
 
 
 ## Setup
+
+Node.js 20 or later is required.
 
 ```bash
 npm install
